@@ -1,0 +1,15 @@
+# root folder stuff
+*.pyc
+.venv
+.vscode
+.env
+.env.example
+.gitignore
+test.ipynb
+todo.txt
+.git
+src/scores
+src/pdfs
+src/QuestionDataset.json
+Dockerfile
+docker-compose.yml

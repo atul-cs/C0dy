@@ -1,0 +1,708 @@
+[
+    {
+        "question": "What two main types of detection or segmentation does the chapter on finding the structure of documents primarily cover?",
+        "ground_truth_answer": "Sentence and topic detection or segmentation.",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            2
+        ]
+    },
+    {
+        "question": "What are the two primary components of Natural Language Processing?",
+        "ground_truth_answer": "Natural Language Understanding (NLU) and Natural Language Generation (NLG)",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            8
+        ]
+    },
+    {
+        "question": "How is the phrase 'Open the door' typically interpreted during pragmatic analysis?",
+        "ground_truth_answer": "It is interpreted as a request instead of an order.",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            14
+        ]
+    },
+    {
+        "question": "What is the term used for the smallest parts of words that convey aspects of meaning?",
+        "ground_truth_answer": "Morphemes",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            20
+        ]
+    },
+    {
+        "question": "What specific tokenization and internal structure analysis problems are highlighted by the example involving see?",
+        "ground_truth_answer": "The example presents the problem of tokenization of the word didn't and the investigation of the internal structure of the word anyone.",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            26
+        ]
+    },
+    {
+        "question": "What is the plural form of the word mouse in inflectional morphology?",
+        "ground_truth_answer": "mice",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            32
+        ]
+    },
+    {
+        "question": "How do nonlinear languages handle structural components in word formation?",
+        "ground_truth_answer": "Nonlinear languages allow structural components to merge nonsequentially in order to apply tonal morphemes or change the consonantal or vocalic templates of words.",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            38
+        ]
+    },
+    {
+        "question": "What linguistic phenomenon involves coining unconventional yet meaningful new words or senses?",
+        "ground_truth_answer": "productivity and creativity in language",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            44
+        ]
+    },
+    {
+        "question": "What role do merge rules play in morphophonemic templates?",
+        "ground_truth_answer": "Merge rules ensure that structured representations from morphophonemic templates are converted into exactly the surface forms, both orthographic and phonological, used in the natural language.",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            50
+        ]
+    },
+    {
+        "question": "What linguistic distinction, introduced alongside langue and parole, is used by Noam Chomsky to describe the two fundamental approaches to language?",
+        "ground_truth_answer": "The competence versus performance duality.",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            56
+        ]
+    },
+    {
+        "question": "What is morphological parsing?",
+        "ground_truth_answer": "Morphological parsing is a process by which word forms of a language are associated with corresponding linguistic descriptions.",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            62
+        ]
+    },
+    {
+        "question": "What are the edges in a finite-state transducer network referred to as?",
+        "ground_truth_answer": "Arcs",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            68
+        ]
+    },
+    {
+        "question": "Which researchers have discussed finite-state models for the Korean language?",
+        "ground_truth_answer": "Kim, Lee and Rim, and Han",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            74
+        ]
+    },
+    {
+        "question": "Which specific type of language morphology is functional morphology particularly useful for modeling?",
+        "ground_truth_answer": "fusional morphologies",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            80
+        ]
+    },
+    {
+        "question": "How many languages are supported by the open-source models available in the framework?",
+        "ground_truth_answer": "More than a dozen languages are available.",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            86
+        ]
+    },
+    {
+        "question": "What is the primary function of sentence boundary detection in natural language processing?",
+        "ground_truth_answer": "Sentence boundary detection deals with automatically segmenting a sequence of word tokens into sentence units.",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            92
+        ]
+    },
+    {
+        "question": "How do traditional rule-based sentence segmentation systems handle abbreviations to determine sentence boundaries?",
+        "ground_truth_answer": "They rely on patterns to identify potential ends of sentences and use lists of abbreviations to disambiguate them, preventing segmentation if the word preceding the boundary is a known abbreviation.",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            98
+        ]
+    },
+    {
+        "question": "How can text segmentation be framed as a three-class classification problem?",
+        "ground_truth_answer": "Text segmentation can be framed as a three-class problem consisting of a sentence boundary with an abbreviation, a sentence boundary without an abbreviation, and an abbreviation that is not a boundary.",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            104
+        ]
+    },
+    {
+        "question": "What is the primary focus of discriminative sequence models compared to generative ones?",
+        "ground_truth_answer": "Discriminative sequence models focus on features that categorize the differences between the labelling of examples.",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            110
+        ]
+    },
+    {
+        "question": "Which machine learning approach did Kokkinakis use to deduce rules for identifying sentence boundaries?",
+        "ground_truth_answer": "transformation based learning (TBL)",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            116
+        ]
+    },
+    {
+        "question": "What foundational model class do Conditional Random Fields (CRFs) extend, and how do they differ fundamentally from local classifiers in how they process sequence boundary decisions?",
+        "ground_truth_answer": "Conditional Random Fields (CRFs) are an extension of maximum entropy models (and are a class of log-linear models for labelling structures). Unlike local classifiers that predict sentences or topic boundaries independently, CRFs can oversee the whole sequence of boundary hypotheses to make their decisions.",
+        "question_type": "multi-hop",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            122,
+            123,
+            124
+        ]
+    },
+    {
+        "question": "What are the primary differences in what dependency structures versus phrase structures explicitly represent, and how do their foundational formalisms handle sentence composition?",
+        "ground_truth_answer": "Dependency structures explicitly represent head-dependent relations using directed arcs, functional categories via arc labels, and possibly structural categories like part-of-speech tags. In contrast, phrase structures explicitly represent phrases as non-terminal nodes, structural categories as non-terminal labels, and possibly some functional categories. Regarding their formalisms, phrase structure grammar breaks a sentence down hierarchically into constituents (such as NP, PP, and VP) that are further subdivided into smaller constituents. Dependency grammar, on the other hand, consists of lexical items linked by binary asymmetric relations called dependencies, focusing on grammatical relations between individual words rather than proposing a strictly nested phrase hierarchy, though it uses a recursive network of labeled relations.",
+        "question_type": "multi-hop",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            134,
+            135
+        ]
+    },
+    {
+        "question": "How do sentence parsing and part-of-speech tagging respectively contribute to natural language processing tasks like text-to-speech synthesis and document summarization?",
+        "ground_truth_answer": "Part-of-speech (POS) tagging assigns each word in a sentence its most likely part of speech, which is necessary for tasks like text-to-speech systems to know word functions (such as distinguishing between a verb and a noun) to produce natural intonation. Parsing, on the other hand, recursively partitions words into individual constituents like verb phrases and noun phrases, which elegantly approaches the task of sentence compression to include only relevant portions of a sentence in document summarization.",
+        "question_type": "multi-hop",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            140,
+            141,
+            142
+        ]
+    },
+    {
+        "question": "What are the specific knowledge acquisition bottlenecks encountered when using CFGs for natural language syntax analysis, and how does the treebank approach solve both of them?",
+        "ground_truth_answer": "The two knowledge acquisition bottlenecks are that it is far too complex to simply list all the syntactic rules for a natural language in terms of CFGs, and we need to know which analysis is the most plausible for a given input sentence. The treebank approach addresses both of these bottlenecks in one stroke by providing a collection of sentences where each sentence has a complete syntax analysis judged by a human expert to be the most possible analysis for that sentence.",
+        "question_type": "multi-hop",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            146,
+            147,
+            148
+        ]
+    },
+    {
+        "question": "What syntactic analysis approach is typically preferred for languages like English that rely on phrase structure trees, and what structural word order category does English fall under according to its grammar rules?",
+        "ground_truth_answer": "Phrase structure analysis is typically used for languages like English, and English falls under the SVO (Subject-Verb-Object) word order category.",
+        "question_type": "multi-hop",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            153,
+            154
+        ]
+    },
+    {
+        "question": "How are the nodes and directed connections in a dependency graph defined and indexed in relation to the words of an input sentence?",
+        "ground_truth_answer": "In a dependency graph, the words of the input sentence are treated as the only vertices or nodes, which are linked together by directed arcs representing binary relations from a head word to its dependent word. By convention, the 0 index is used to indicate the root symbol, and directed arcs are drawn from the head word to the dependent word, with each word depending on exactly one parent (either another word or a dummy root symbol).",
+        "question_type": "multi-hop",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            158,
+            159,
+            160
+        ]
+    },
+    {
+        "question": "In phrase structure analysis derived from traditional sentence diagrams, what are the specific markers used to designate the subject and the predicate of a sentence, such as in the Penn Treebank example 'Mr. Baker seems especially sensitive'?",
+        "ground_truth_answer": "The subject of the sentence is marked with the SBJ marker, and the predicate of the sentence is marked with the PRD marker.",
+        "question_type": "multi-hop",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            165,
+            166,
+            164
+        ]
+    },
+    {
+        "question": "What is the specific input string used to demonstrate a derivation sequence of actions, and how does expanding exclusively on the rightmost nonterminal for this input correspond to the construction of its parse tree?",
+        "ground_truth_answer": "The specific input string used is \"a and b or c\". Expanding exclusively on the rightmost nonterminal in each sentential form during this derivation is called a rightmost derivation, which corresponds exactly to constructing the parse tree from left to right, one symbol at a time.",
+        "question_type": "multi-hop",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            170,
+            171,
+            172
+        ]
+    },
+    {
+        "question": "What is the name of the early recognition parsing algorithm associated with the worst-case exponential time parsing behavior, and what specific parsing table steps illustrate the reduction of expressions involving 'a', 'b', and 'c'?",
+        "ground_truth_answer": "The early recognition parsing algorithm is the CYK (Cocke, Kasami) algorithm, which in the worst case can lead to exponential time relative to the grammar size and require backtracking. The specific parsing table steps show operations such as shifting 'a', reducing to (N a), shifting 'and' and 'b', reducing to (N b) and subsequently to (N (N a) and (N b)), shifting 'or' and 'c', reducing to (N c), and ultimately performing reductions like N->N or N up to the final Accept state.",
+        "question_type": "multi-hop",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            176,
+            177,
+            178
+        ]
+    },
+    {
+        "question": "What is the exact mathematical formula used to calculate the maximum likelihood estimation for the rule probabilities from the treebank?",
+        "ground_truth_answer": "I am sorry, but the provided context does not contain enough information to answer this question.",
+        "question_type": "unanswerable",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            182
+        ]
+    },
+    {
+        "question": "What is the specific regularization penalty applied to the parameter vector w during optimization?",
+        "ground_truth_answer": "I am sorry, but the provided context does not contain enough information to answer this question.",
+        "question_type": "unanswerable",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            188
+        ]
+    },
+    {
+        "question": "What are the specific programming languages used to implement the rich meaning representation for travel reservation applications?",
+        "ground_truth_answer": "I am sorry, but the provided context does not contain enough information to answer your question about the programming languages used.",
+        "question_type": "unanswerable",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            194
+        ]
+    },
+    {
+        "question": "How does a Semantic theory handle morphological variations in words that change their syntactic category?",
+        "ground_truth_answer": "I am sorry, but the provided context does not contain enough information to answer this question.",
+        "question_type": "unanswerable",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            200
+        ]
+    },
+    {
+        "question": "What is the formal FOPC representation for the sentence 'Percy placed the penguin on the podium'?",
+        "ground_truth_answer": "I am sorry, but the provided context does not contain enough information to answer this question.",
+        "question_type": "unanswerable",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            206
+        ]
+    },
+    {
+        "question": "What are the specific accuracy benchmarks for deep machine learning systems compared to shallow systems?",
+        "ground_truth_answer": "I am sorry, but the provided context does not contain enough information to answer your question.",
+        "question_type": "unanswerable",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            212
+        ]
+    },
+    {
+        "question": "What are the etymological origins of homonymy and polysemy in linguistics?",
+        "ground_truth_answer": "I am sorry, but the provided context does not contain information about the etymological origins of homonymy and polysemy.",
+        "question_type": "unanswerable",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            218
+        ]
+    },
+    {
+        "question": "What is the precise time complexity of leak's dictionary based sense disambiguation algorithm when implemented in modern Python libraries?",
+        "ground_truth_answer": "I am sorry, but the provided context does not contain information about the time complexity or modern Python implementation of leak's dictionary based sense disambiguation algorithm.",
+        "question_type": "unanswerable",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            224
+        ]
+    },
+    {
+        "question": "What is the computational time complexity overhead of using local collections compared to syntactic relations for word disambiguation?",
+        "ground_truth_answer": "I am sorry, but the provided context does not contain enough information to answer this question.",
+        "question_type": "unanswerable",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            230
+        ]
+    },
+    {
+        "question": "What is the primary difference between formal semantics and conceptual semantics in computational linguistics?",
+        "ground_truth_answer": "The provided context does not contain enough information to answer this question.",
+        "question_type": "unanswerable",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            236
+        ]
+    },
+    {
+        "question": "What is the specific computational time complexity difference between constituent parsing and dependency parsing when analyzing semantic roles?",
+        "ground_truth_answer": "I am sorry, but the provided context does not contain information about the computational time complexity of constituent parsing versus dependency parsing.",
+        "question_type": "unanswerable",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            242
+        ]
+    },
+    {
+        "question": "What is the computational time complexity required to extract semantic arguments during the labeling process?",
+        "ground_truth_answer": "I am sorry, but the provided context does not contain information about the computational time complexity required for the labeling process.",
+        "question_type": "unanswerable",
+        "source_document": "./pdfs/NLP1.pdf",
+        "chunk_indices": [
+            248
+        ]
+    },
+    {
+        "question": "What kind of structural description can identify a natural pause or break in sentence intonation?",
+        "ground_truth_answer": "Parsing",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP2.pptx",
+        "chunk_indices": [
+            2
+        ]
+    },
+    {
+        "question": "What are syntactic parsers commonly utilized for in modern natural language processing?",
+        "ground_truth_answer": "Syntactic parsers are routinely used in many applications in contemporary NLP.",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP2.pptx",
+        "chunk_indices": [
+            6
+        ]
+    },
+    {
+        "question": "What is the primary goal of input sentences in a text-to-speech application?",
+        "ground_truth_answer": "They are to be converted to a spoken output that should sound like it was spoken by a native speaker of the language.",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP2.pptx",
+        "chunk_indices": [
+            10
+        ]
+    },
+    {
+        "question": "What kind of additional information besides the input sentence does a parser need to recover syntax?",
+        "ground_truth_answer": "Syntactic rules",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP2.pptx",
+        "chunk_indices": [
+            14
+        ]
+    },
+    {
+        "question": "What kind of methods can be utilized to learn a scoring function over all sentences when each sentence in a treebank has a probable syntactic analysis?",
+        "ground_truth_answer": "Supervised machine learning methods",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP2.pptx",
+        "chunk_indices": [
+            18
+        ]
+    },
+    {
+        "question": "What resource helps solve the second knowledge acquisition problem related to syntax analysis and grammar rules?",
+        "ground_truth_answer": "Treebank",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP2.pptx",
+        "chunk_indices": [
+            22
+        ]
+    },
+    {
+        "question": "What mathematical definition represents Context-Free Grammar, and how does the grammatical concept involving the roles words play in sentences relate to dataset feature extraction?",
+        "ground_truth_answer": "Context-Free Grammar (CFG) is mathematically defined as a 4-tuple (N, T, S, P), where N is non-terminal symbols, T is terminal symbols, S is the start symbol, and P represents production rules. The grammatical concept of part-of-speech, which deals with the roles words play in sentences, is used alongside surrounding words and syntactic information to extract relevant features from a dataset's context to serve as input to an SVM.",
+        "question_type": "multi-hop",
+        "source_document": "./pdfs/NLP2.pptx",
+        "chunk_indices": [
+            26,
+            27,
+            28
+        ]
+    },
+    {
+        "question": "In the sentence 'The quick brown fox jumps over the lazy dog', how are the words that modify or describe nouns classified, and what specific examples of these word types are identified in that sentence?",
+        "ground_truth_answer": "Words that modify or describe a noun or pronoun are classified as adjectives. In the example sentence 'The quick brown fox jumps over the lazy dog', the words 'quick' and 'brown' are identified as adjectives modifying the noun 'fox'. Additionally, words that serve as grammatical markers of definiteness or indefiniteness, such as 'The', are classified as determiners or articles.",
+        "question_type": "multi-hop",
+        "source_document": "./pdfs/NLP2.pptx",
+        "chunk_indices": [
+            30,
+            31,
+            32
+        ]
+    },
+    {
+        "question": "How do rule-based part-of-speech taggers determine word categories compared to statistical methods, and what specific rule mechanism is used to identify noun suffixes like those found in words such as 'development'?",
+        "ground_truth_answer": "Rule-based part-of-speech taggers assign tags directly based on predefined rules, such as specific word characteristics and contextual cues (for instance, designating the noun tag to words ending in common noun-forming suffixes like '-tion' or '-ment'), whereas statistical POS tagging uses trained algorithms to predict tags probabilistically.",
+        "question_type": "multi-hop",
+        "source_document": "./pdfs/NLP2.pptx",
+        "chunk_indices": [
+            34,
+            35,
+            36
+        ]
+    },
+    {
+        "question": "What is the time complexity of the shift-reduce parsing algorithm when processing the input string a1-(a2+a3)?",
+        "ground_truth_answer": "I am sorry, but the provided context does not contain information about the time complexity of the shift-reduce parsing algorithm.",
+        "question_type": "unanswerable",
+        "source_document": "./pdfs/NLP2.pptx",
+        "chunk_indices": [
+            38
+        ]
+    },
+    {
+        "question": "What is the precedence order between the addition and subtraction operators in this grammar?",
+        "ground_truth_answer": "I am sorry, but the provided context does not contain enough information to determine the precedence order between the addition and subtraction operators.",
+        "question_type": "unanswerable",
+        "source_document": "./pdfs/NLP2.pptx",
+        "chunk_indices": [
+            42
+        ]
+    },
+    {
+        "question": "What is the algorithmic time complexity of converting a grammar into Chomsky Normal Form using chart parsing?",
+        "ground_truth_answer": "I am sorry, but the provided context does not contain information about the time complexity of converting a grammar into Chomsky Normal Form.",
+        "question_type": "unanswerable",
+        "source_document": "./pdfs/NLP2.pptx",
+        "chunk_indices": [
+            46
+        ]
+    },
+    {
+        "question": "What is the specific time complexity for converting a context-free grammar into Chomsky Normal Form using chart parsing?",
+        "ground_truth_answer": "I am sorry, but the provided context does not contain enough information to answer this question.",
+        "question_type": "unanswerable",
+        "source_document": "./pdfs/NLP2.pptx",
+        "chunk_indices": [
+            50
+        ]
+    },
+    {
+        "question": "What is the time complexity of the chart parsing algorithm when processing ambiguous grammars with up to four non-terminals?",
+        "ground_truth_answer": "I am sorry, but the provided context does not contain information about the time complexity of the chart parsing algorithm or processing grammars with four non-terminals.",
+        "question_type": "unanswerable",
+        "source_document": "./pdfs/NLP2.pptx",
+        "chunk_indices": [
+            54
+        ]
+    },
+    {
+        "question": "How are scores or probabilities utilized in the context of context-free grammar parses?",
+        "ground_truth_answer": "Scores or probabilities are assigned to the rules in order to provide a score or probability for each derivation.",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP3.pptx",
+        "chunk_indices": [
+            2
+        ]
+    },
+    {
+        "question": "What is the conditioning context in the probability P(di|d1,……..,di-1) referred to as?",
+        "ground_truth_answer": "history",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP3.pptx",
+        "chunk_indices": [
+            5
+        ]
+    },
+    {
+        "question": "What determines the score assigned to a given pair of inputs and outputs in the feature vector representation?",
+        "ground_truth_answer": "The value of ø(x,y).w serves as the score, where ø(x,y) is the feature vector and w is the weight parameter vector.",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP3.pptx",
+        "chunk_indices": [
+            8
+        ]
+    },
+    {
+        "question": "Which classification approaches rely on very different machine learning algorithms such as boosting and support vector machines?",
+        "ground_truth_answer": "Discriminative classification approaches",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP3.pptx",
+        "chunk_indices": [
+            11
+        ]
+    },
+    {
+        "question": "What are the two originally proposed methods for computing similarity scores to decide when a document should be chopped, and how does the vocabulary introduction method function compared to block comparison?",
+        "ground_truth_answer": "The two originally proposed methods for computing similarity scores to chop a document are block comparison and vocabulary introduction. Block comparison compares adjacent blocks of text based on how many words the adjacent blocks have in common. The vocabulary introduction method, on the other hand, assigns a score to a token-sequence gap based on the number of new words seen in the interval in which it is the midpoint (specifically returning the number of terms in block b seen for the first time in the text).",
+        "question_type": "multi-hop",
+        "source_document": "./pdfs/NLP3.pptx",
+        "chunk_indices": [
+            14,
+            15,
+            16
+        ]
+    },
+    {
+        "question": "How do the training complexities of discriminative sequence classification methods, such as Conditional Random Fields (which extend maximum entropy), compare to generative approaches?",
+        "ground_truth_answer": "In terms of complexity (time and memory), the training of discriminative sequence classification approaches is more complex than the training of generative ones because they require finding the best assignment of labels by looking at neighbouring decisions to label.",
+        "question_type": "multi-hop",
+        "source_document": "./pdfs/NLP3.pptx",
+        "chunk_indices": [
+            17,
+            18,
+            19
+        ]
+    },
+    {
+        "question": "What is the exact memory footprint difference in gigabytes when training the HELM generative model compared to discriminative models?",
+        "ground_truth_answer": "I am sorry, but the provided context does not contain information about the memory footprint or gigabytes required for training HELM compared to discriminative models.",
+        "question_type": "unanswerable",
+        "source_document": "./pdfs/NLP3.pptx",
+        "chunk_indices": [
+            20
+        ]
+    },
+    {
+        "question": "What is the term for the entity that undergoes an action in a predicate-argument structure?",
+        "ground_truth_answer": "Patient",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP4.pdf",
+        "chunk_indices": [
+            2
+        ]
+    },
+    {
+        "question": "What type of models do neural approaches utilize to efficiently extract semantic roles?",
+        "ground_truth_answer": "Deep learning models (e.g., transformers)",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP4.pdf",
+        "chunk_indices": [
+            5
+        ]
+    },
+    {
+        "question": "What is the purpose of Meaning Representation Systems in natural language processing?",
+        "ground_truth_answer": "Meaning Representation Systems capture the meaning of sentences or phrases in a structured, machine-interpretable format to enable computers to process, infer, and generate natural language with contextual understanding.",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP4.pdf",
+        "chunk_indices": [
+            8
+        ]
+    },
+    {
+        "question": "How are graph-based representation structures illustrated for concepts versus sentence meanings in semantic frameworks?",
+        "ground_truth_answer": "Semantic networks utilize graph-based representations where nodes represent concepts and edges represent relationships, as shown by the node for John and edge for eating an apple. Conversely, Abstract Meaning Representation (AMR) represents sentence meaning as a rooted, directed graph, illustrated by the sentence 'The boy wants to go' being represented as want(boy,go).",
+        "question_type": "multi-hop",
+        "source_document": "./pdfs/NLP4.pdf",
+        "chunk_indices": [
+            11,
+            12
+        ]
+    },
+    {
+        "question": "What are the computational and reasoning limitations of First-Order Logic and Semantic Networks when applied to meaning representation?",
+        "ground_truth_answer": "First-Order Logic is computationally expensive, while Semantic Networks lack formal reasoning capabilities.",
+        "question_type": "multi-hop",
+        "source_document": "./pdfs/NLP4.pdf",
+        "chunk_indices": [
+            15,
+            16
+        ]
+    },
+    {
+        "question": "What are the main computational limitations of using Abstract Meaning Representation (AMR) compared to Semantic Networks in large-scale natural language processing tasks?",
+        "ground_truth_answer": "I am sorry, but the provided context does not contain enough information to answer this question.",
+        "question_type": "unanswerable",
+        "source_document": "./pdfs/NLP4.pdf",
+        "chunk_indices": [
+            17
+        ]
+    },
+    {
+        "question": "Why is choosing the units for a language model a challenging task?",
+        "ground_truth_answer": "Selecting the units over which a language model should be defined is a difficult problem particularly in languages other than English.",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP5.pdf",
+        "chunk_indices": [
+            2
+        ]
+    },
+    {
+        "question": "What two evaluation criteria are used to determine if a language model successfully estimates word sequence probabilities?",
+        "ground_truth_answer": "Coverage rate and perplexity on a held out test set that does not form part of the training data.",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP5.pdf",
+        "chunk_indices": [
+            6
+        ]
+    },
+    {
+        "question": "How are n-grams treated when their training data counts exceed the predetermined threshold in backoff smoothing?",
+        "ground_truth_answer": "N-grams retain their maximum-likelihood estimates, discounted by a factor t.",
+        "question_type": "factoid",
+        "source_document": "./pdfs/NLP5.pdf",
+        "chunk_indices": [
+            14
+        ]
+    },
+    {
+        "question": "How do linear model interpolation and modified Kneser-Ney smoothing differ in how they process language model estimates, specifically regarding their parameter constraints or discounting factors, and what iterative procedure is associated with maximum-likelihood estimation smoothing?",
+        "ground_truth_answer": "In modified Kneser-Ney smoothing, different discounting factors D1, D2, and D3+ are used for n-grams with exactly one, two, or three or more counts. In contrast, linear model interpolation combines M models using model-specific weights lambda, where the constraints 0 <= lambda <= 1 and the sum of all lambda m equal 1 must hold, with weights estimated by maximizing log-likelihood on a held-out dataset. Additionally, the expectation-maximization (EM) procedure is associated with maximum-likelihood estimation smoothing.",
+        "question_type": "multi-hop",
+        "source_document": "./pdfs/NLP5.pdf",
+        "chunk_indices": [
+            18,
+            19,
+            20
+        ]
+    },
+    {
+        "question": "What is the most commonly used prior distribution for Bayesian parameter estimation in language models, and how does selecting a uniform distribution as the prior affect the maximum a posteriori (MAP) estimate?",
+        "ground_truth_answer": "The most commonly used prior distribution in language models is the Dirichlet distribution. However, if a uniform distribution is assumed as the prior, the maximum a posteriori (MAP) estimate becomes equivalent to the maximum-likelihood estimate (which is also equivalent to the maximum-likelihood estimate with Laplace smoothing).",
+        "question_type": "multi-hop",
+        "source_document": "./pdfs/NLP5.pdf",
+        "chunk_indices": [
+            24,
+            23
+        ]
+    },
+    {
+        "question": "How does the Dirichlet prior affect the computational time complexity during the MAP estimation process?",
+        "ground_truth_answer": "I am sorry, but the provided context does not contain information about the computational time complexity of the MAP estimation process.",
+        "question_type": "unanswerable",
+        "source_document": "./pdfs/NLP5.pdf",
+        "chunk_indices": [
+            26
+        ]
+    },
+    {
+        "question": "What is the exact memory footprint reduction achieved by using large-scale distributed language models at the second pass rescoring stage compared to using them exclusively in the first pass?",
+        "ground_truth_answer": "I am sorry, but the provided context does not contain information about the exact memory footprint reduction or a comparison of using large-scale distributed language models exclusively in the first pass.",
+        "question_type": "unanswerable",
+        "source_document": "./pdfs/NLP5.pdf",
+        "chunk_indices": [
+            30
+        ]
+    }
+]
