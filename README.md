@@ -1,5 +1,9 @@
 # COdy — Grounded Study Notes Q&A Assistant
 
+
+https://github.com/user-attachments/assets/295d1618-5568-45b6-b101-99a262c909f4
+
+
 A Retrieval-Augmented Generation (RAG) app that answers questions strictly from ingested PDF notes, cites exact source filenames and page numbers, and refuses out-of-scope questions instead of hallucinating.
 
 ## Architecture & Stack
