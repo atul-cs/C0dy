@@ -14,5 +14,4 @@ wheels/
 # Personal Files
 src/pdfs
 src/log/*
-test.ipynb
-todo.txt
+temp.py

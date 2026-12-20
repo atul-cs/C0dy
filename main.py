@@ -1,9 +1,10 @@
+# Built-in
+from fastapi.responses import FileResponse
 from contextlib import asynccontextmanager
 import logging
-
+# External / Installed
 from fastapi import FastAPI, HTTPException
-from fastapi_swagger_dark import install
-
+# Internal files
 from src.schemas import InputText, GeminiFormat, ask, ask_alexa, close_clients
 
 logging.basicConfig(
@@ -23,13 +24,13 @@ async def lifespan(app: FastAPI):
     yield
     await close_clients()
 
-app = FastAPI(docs_url=None,lifespan=lifespan)
-install(app) # Optional
+app = FastAPI(lifespan=lifespan)
 
 # Root - Get
 @app.get('/')
 async def root():
-    return {"message": "Welcome to root of the Page."}
+    # return {"message": "Welcome to root of the Page."}
+    return FileResponse('index.html')
 
 # Ask - POST
 @app.post('/ask')

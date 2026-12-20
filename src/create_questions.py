@@ -1,30 +1,32 @@
 import logging
-logging.basicConfig(
-    level=logging.INFO,
-    format="%(levelname)s - %(message)s",
-)
-for i in ['httpcore','httpx','httpx2','openai']: logging.getLogger(i).setLevel(logging.WARNING)
-
 import asyncio
 import json
 from pathlib import Path
 
+from qdrant_client import AsyncQdrantClient,models
 from dotenv import load_dotenv
 
-from src.schemas import chat_parse,qdrantClient,close_clients, models
+from src.schemas import chat_parse,close_clients, qdrantClient
 from src.models import question_format
 from src.prompts import load_prompt
 load_dotenv()
+
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(levelname)s - %(message)s",
+    force=True
+)
+for i in ['httpcore','httpx','httpx2','openai']: logging.getLogger(i).setLevel(logging.WARNING)
 
 factoid_prompt = load_prompt('factoid')
 multi_hop_prompt = load_prompt('multi-hop')
 unanswer_prompt = load_prompt('unanswer')
 
-async def findChunkSize(sources: list[str]):
+async def findChunkSize(sources: list[str],collection_name:str='KnowledgeBase800',client:AsyncQdrantClient = qdrantClient) -> list[int]:
     chunk_sizes = []
     for i in sources:
-        a = await qdrantClient.count(
-        collection_name='KnowledgeBase',
+        a = await client.count(
+        collection_name=collection_name,
         count_filter=models.Filter(
             must=[
                 models.FieldCondition(

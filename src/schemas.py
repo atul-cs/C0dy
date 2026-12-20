@@ -1,13 +1,14 @@
+# Built-in
 import os
 import json
 import logging
 import asyncio
 from time import perf_counter
-
+# External / Installed
 from qdrant_client import AsyncQdrantClient
 from openai import AsyncOpenAI, RateLimitError, InternalServerError
 from dotenv import load_dotenv
-
+# Internal files
 from src.models import InputText, GeminiFormat, ResponseWithUsage, ModelError, Chunk, QdrantClientError
 from src.prompts import load_prompt
 
@@ -15,10 +16,8 @@ load_dotenv()
 logger = logging.getLogger(__name__)
 gemini = AsyncOpenAI(base_url='https://generativelanguage.googleapis.com/v1beta/openai/',api_key= os.getenv('GEMINI_API_KEY'))
 openrouter = AsyncOpenAI(base_url='https://openrouter.ai/api/v1',api_key= os.getenv('OPENROUTER_API_KEY'))
-qdrantClient = AsyncQdrantClient(
-    url=os.getenv('QDRANT_URL', "http://localhost:6333"),
-    api_key=os.getenv('QDRANT_API_KEY') or None,
-)
+# qdrantClient = AsyncQdrantClient(url=os.getenv('QDRANT_URL', "http://localhost:6333"))
+qdrantClient = AsyncQdrantClient(path=os.getenv('QDRANT_PATH','src/qdrant_local'))
 
 async def close_clients():
     results = await asyncio.gather(
@@ -36,7 +35,7 @@ async def chat_parse(
     model: str='gemini-3.5-flash-lite',
     reasoning_effort: str = 'minimal',
     response_format = GeminiFormat,
-    retry_limit: int = 5,
+    retry_limit: int = 3,
     retry_time: int = 30,
     ):
     if systemprompt=="":
@@ -70,7 +69,7 @@ async def query(
     input: str,
     top_k: int=8,
     score_threshold: float=0.57,
-    collection_name:str ='KnowledgeBase800', # Newer KnowledgeBase with chunk size 800/150 which gives better scores.
+    collection_name:str ='KnowledgeBase800', # Newer KnowledgeBase with chunk size 800/150
     retry_limit:int=2,
     ):
     for _ in range(retry_limit):

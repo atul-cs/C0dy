@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doubt Solver</title>
+    <style>
+        body {
+            font-family: 16px sans-serif;
+            max-width: 750px;
+            margin-left: 25%;
+            margin-right: 25%;
+        }
+
+        textarea,
+        input[type='text'] {
+            width: 100%;
+            box-sizing: border-box;
+            margin-bottom: 10px;
+            padding: 8px;
+        }
+
+        textarea {
+            height: 350px;
+            resize: vertical;
+        }
+
+        input {
+            width: max-content;
+            box-sizing: border-box;
+        }
+
+        fieldset {
+            border: 1px solid goldenrod;
+            margin: 10px;
+            padding: 8px;
+        }
+    </style>
+</head>
+
+<body>
+    <textarea name="output" class="textarea" id="output" placeholder="Answer will be shown here..." readonly></textarea>
+    <form action="/" id="request">
+        <input type="text" id="prompt" placeholder="Tell me about NLP" required>
+        <button type="submit" id="submit">Ask</button>
+        <fieldset>
+            <legend>Model:</legend>
+            <label><input type="radio" name="model" id="mr1" value="gemini-3.5-flash-lite" checked>Gemini 3.5 Flash
+                Lite</label>
+            <label><input type="radio" name="model" id="mr2" value="gemini-3.1-flash-lite">Gemini 3.1 Flash Lite</label>
+            <label><input type="radio" name="model" id="mr3" value="gemini-4-hydrogen">Gemini 4 Hydrogen</label>
+            <label><input type="radio" name="model" id="mr4" value="gemini-3.8-flash">Gemini 3.8 Flash</label>
+            <label><input type="radio" name="model" id="mr5" value="gemini-3.6-flash">Gemini 3.6 Flash</label>
+        </fieldset>
+        <fieldset>
+            <legend>Reasoning effort:</legend>
+            <label><input type="radio" name="reasoning_effort" id="re1" value="minimal" checked>Minimal</label>
+            <label><input type="radio" name="reasoning_effort" id="re2" value="low">Low</label>
+            <label><input type="radio" name="reasoning_effort" id="re3" value="medium">Balanced</label>
+            <label><input type="radio" name="reasoning_effort" id="re4" value="high">High</label>
+            <label><input type="radio" name="reasoning_effort" id="re5" value="xhigh">Max</label>
+        </fieldset>
+    </form>
+    <script>
+        const form = document.getElementById('request');
+        const prompt = document.getElementById('prompt');
+        const output = document.getElementById('output');
+        const submit = form.querySelector('button[type="submit"]');
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const prompt = prompt.value.trim();
+            if (!prompt) return;
+
+            const model = form.querySelector('input[name="model"]:checked').value;
+            const reasoning_effort = form.querySelector('input[name="reasoning_effort"]:checked').value;
+
+            submit.disabled = true;
+            output.value = 'Thinking...';
+
+            try {
+                const res = await fetch('/ask', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ prompt, model, reasoning_effort }),
+                });
+
+                if (!res.ok) {
+                    const errData = await res.json().catch(() => ({}));
+                    throw new Error(errData.detail || `Request failed (${res.status})`);
+                }
+
+                const data = await res.json();
+                let result = data.answer || '';
+
+                if (data.is_answered && Array.isArray(data.citations) && data.citations.length > 0) {
+                    const sources = data.citations
+                        .map((c) => `- ${c.source} (pg-${c.page_number})`)
+                        .join('\n');
+                    result += `\n\nSources:\n${sources}`;
+                }
+
+                output.value = result;
+            } catch (err) {
+                output.value = `Error: ${err.message}`;
+            } finally {
+                submit.disabled = false;
+            }
+        });
+    </script>
+</body>
+
+</html>

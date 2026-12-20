@@ -1,21 +1,35 @@
+# Built-in
 import os
 import asyncio
 import logging
 import re
 import uuid
 from time import perf_counter
-
+# External / Installed
 from qdrant_client import AsyncQdrantClient, models
 from openai import AsyncOpenAI, RateLimitError
 from dotenv import load_dotenv
-import pymupdf
-
+# Internal files
 from src.models import Chunk
 
 logging.basicConfig(
     level=logging.INFO,
     format="%(levelname)s - %(message)s",
 )
+
+try:
+    import pymupdf
+except ModuleNotFoundError:
+    logging.info("Installing pymupdf")
+    import subprocess
+    import shutil
+    import sys
+    if shutil.which('uv'):
+        subprocess.check_call(['uv','pip','install','pymupdf'])
+    else:
+        subprocess.check_call([sys.executable,'-m','pip','install','pymupdf'])
+    import pymupdf
+
 
 load_dotenv()
 gemini = AsyncOpenAI(base_url='https://generativelanguage.googleapis.com/v1beta/openai/',api_key= os.getenv('GEMINI_API_KEY'))
@@ -65,9 +79,9 @@ def chunker(source: str, chunk_size: int = 800, overlap: int = 150) -> list[Chun
     return all_chunks
 
 # Creates Collection if not exisiting. (Usually used once)
-async def create_collection(collection_name: str ,vector_size: int = 3072) -> None:
-    if not await qdrantClient.collection_exists(collection_name=collection_name):
-        await qdrantClient.create_collection(
+async def create_collection(collection_name: str ,vector_size: int = 3072,client:AsyncQdrantClient=qdrantClient) -> None:
+    if not await client.collection_exists(collection_name=collection_name):
+        await client.create_collection(
             collection_name=collection_name,
             vectors_config=models.VectorParams(
                 size=vector_size,
@@ -128,8 +142,8 @@ def create_pointstruct(all_chunks: list[Chunk], all_vectors: list[list[float]]):
     return all_points
 
 # Upserting points to Qdrant Client.
-async def upload(collection_name: str, points: list[models.PointStruct]) -> bool:
-    result = await qdrantClient.upsert(collection_name,points)
+async def upload(collection_name: str, points: list[models.PointStruct],client:AsyncQdrantClient = qdrantClient) -> bool:
+    result = await client.upsert(collection_name,points)
     if result.status == 'completed':
         return True
     else:

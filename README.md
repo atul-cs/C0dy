@@ -1,11 +1,3 @@
----
-title: COdy
-emoji: 📚
-colorFrom: blue
-colorTo: indigo
-sdk: docker
-app_port: 7860
----
 # COdy — Grounded Study Notes Q&A Assistant
 
 A Retrieval-Augmented Generation (RAG) app that answers questions strictly from ingested PDF notes, cites exact source filenames and page numbers, and refuses out-of-scope questions instead of hallucinating.
