@@ -64,20 +64,20 @@
     </form>
     <script>
         const form = document.getElementById('request');
-        const prompt = document.getElementById('prompt');
+        const promptInput = document.getElementById('prompt');
         const output = document.getElementById('output');
-        const submit = form.querySelector('button[type="submit"]');
+        const submitBtn = form.querySelector('button[type="submit"]');
 
         form.addEventListener('submit', async (e) => {
             e.preventDefault();
 
-            const prompt = prompt.value.trim();
+            const prompt = promptInput.value.trim();
             if (!prompt) return;
 
             const model = form.querySelector('input[name="model"]:checked').value;
             const reasoning_effort = form.querySelector('input[name="reasoning_effort"]:checked').value;
 
-            submit.disabled = true;
+            submitBtn.disabled = true;
             output.value = 'Thinking...';
 
             try {
@@ -106,7 +106,7 @@
             } catch (err) {
                 output.value = `Error: ${err.message}`;
             } finally {
-                submit.disabled = false;
+                submitBtn.disabled = false;
             }
         });
     </script>
